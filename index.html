@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andrey Guitars — личная коллекция</title>
+  <meta name="description" content="Личная коллекция гитар Андрея: электрика и акустика, их характер, характеристики и музыкальные стили.">
+  <meta name="theme-color" content="#0f0e0c">
+  <link rel="preload" href="assets/fonts/cormorant-normal-cyr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-cyr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23d8a25e'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='38' fill='%230f0e0c'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Andrey Guitars — на главную">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-copy">
+          <strong>ANDREY</strong>
+          <span>GUITARS</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#collection">Коллекция</a>
+        <a href="#styles">Стили</a>
+        <a href="#about">Обо мне</a>
+        <a href="#gallery">Фото</a>
+      </nav>
+
+      <a class="header-contact" href="#contact">Написать <span aria-hidden="true">↗</span></a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span> Личная коллекция · 2026</p>
+          <h1 class="hero-title">
+            Шесть гитар.<br>
+            <em>Одна история.</em>
+          </h1>
+          <p class="lead">Меня зовут Андрей. Это не музей и не витрина — это гитары, на которых я играю, записываю и езжу по делам. У каждой свой голос, вес и повод взять её в руки.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#collection">Смотреть коллекцию <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#styles">Подобрать под стиль</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Коллекция в цифрах">
+            <div><strong>06</strong><span>инструментов</span></div>
+            <div><strong>03</strong><span>электрики</span></div>
+            <div><strong>03</strong><span>акустики</span></div>
+            <div><strong>∞</strong><span>вечеров</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <figure class="hero-frame hero-frame-main">
+            <img src="assets/group-4.jpg" alt="Takamine, Fender Jazzmaster и большая акустика на тёплом фоне" fetchpriority="high">
+            <figcaption class="hero-frame-caption"><span>01</span> Акустика и электрика в одной комнате</figcaption>
+          </figure>
+          <figure class="hero-frame hero-frame-small hero-frame-top">
+            <img src="assets/luna.jpg" alt="Белая полуакустическая гитара Luna" loading="lazy">
+          </figure>
+          <figure class="hero-frame hero-frame-small hero-frame-bottom">
+            <img src="assets/sg.jpg" alt="Красная электрогитара Gibson SG" loading="lazy">
+          </figure>
+          <div class="hero-seal" aria-hidden="true">
+            <span>HOME</span>
+            <strong>STUDIO</strong>
+            <span>SESSIONS</span>
+          </div>
+        </div>
+      </div>
+      <div class="container hero-footnote">
+        <span>Снято дома, без стилистов и ретуши</span>
+        <a href="#collection">Листать коллекцию <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>rock</span><span>blues</span><span>indie</span><span>surf</span><span>folk</span><span>fingerstyle</span><span>jazz</span><span>dream pop</span>
+        <span>rock</span><span>blues</span><span>indie</span><span>surf</span><span>folk</span><span>fingerstyle</span><span>jazz</span><span>dream pop</span>
+      </div>
+    </div>
+
+    <section class="section collection" id="collection">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">01 / Коллекция</p>
+          <div class="section-head-grid">
+            <h2>Шесть характеров.<br><em>Один гитарный дом.</em></h2>
+            <p class="section-intro">Здесь нет «лучшей» гитары. Есть та, что нужна сейчас: для громкого припева, тихой песни под окном или поезда в другой город. Нажмите на карточку, чтобы посмотреть характеристики и стили.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar" data-reveal>
+          <div class="filters" role="group" aria-label="Фильтр по типу гитары">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Все <span>06</span></button>
+            <button class="filter" type="button" data-filter="electric" aria-pressed="false">Электрика <span>03</span></button>
+            <button class="filter" type="button" data-filter="acoustic" aria-pressed="false">Акустика <span>03</span></button>
+          </div>
+          <p class="filter-note" id="filter-note" aria-live="polite">Показаны все инструменты</p>
+        </div>
+
+        <div class="guitar-grid" id="guitar-grid">
+          <article class="guitar-card" data-type="electric" data-reveal>
+            <button class="card-media" type="button" data-open="luna" aria-label="Подробнее о гитаре Luna Semi-Hollow">
+              <img src="assets/luna.jpg" alt="Белая полуакустическая гитара Luna с золотой фурнитурой" loading="lazy" style="--focus: 50% 48%;">
+              <span class="card-badge">Электро</span>
+              <span class="card-number">01</span>
+              <span class="card-open">Подробнее <span aria-hidden="true">↗</span></span>
+            </button>
+            <div class="card-body">
+              <div class="card-meta"><span>Semi-hollow</span><span>24.75"</span></div>
+              <h3>Luna</h3>
+              <p>Белая полуакустика с лунным характером и тёплым, обволакивающим звуком.</p>
+              <div class="card-tags"><span>blues</span><span>rockabilly</span><span>jazz</span></div>
+            </div>
+          </article>
+
+          <article class="guitar-card" data-type="electric" data-reveal>
+            <button class="card-media" type="button" data-open="sg" aria-label="Подробнее о гитаре Gibson SG">
+              <img src="assets/sg.jpg" alt="Красная электрогитара Gibson SG с тремоло Maestro Vibrola" loading="lazy" style="--focus: 50% 58%;">
+              <span class="card-badge">Электро</span>
+              <span class="card-number">02</span>
+              <span class="card-open">Подробнее <span aria-hidden="true">↗</span></span>
+            </button>
+            <div class="card-body">
+              <div class="card-meta"><span>Solid body</span><span>24.75"</span></div>
+              <h3>Gibson SG</h3>
+              <p>Красная, злая и очень удобная. Двойной срез, тонкий гриф и рычаг для вибрато.</p>
+              <div class="card-tags"><span>rock</span><span>hard rock</span><span>blues rock</span></div>
+            </div>
+          </article>
+
+          <article class="guitar-card" data-type="acoustic" data-reveal>
+            <button class="card-media" type="button" data-open="enya" aria-label="Подробнее о гитаре Enya Nova Go">
+              <img src="assets/enya.jpg" alt="Белая карбоновая акустическая гитара Enya Nova Go" loading="lazy" style="--focus: 50% 55%;">
+              <span class="card-badge">Акустика</span>
+              <span class="card-number">03</span>
+              <span class="card-open">Подробнее <span aria-hidden="true">↗</span></span>
+            </button>
+            <div class="card-body">
+              <div class="card-meta"><span>Carbon fiber</span><span>Travel</span></div>
+              <h3>Enya Nova Go</h3>
+              <p>Лёгкая карбоновая акустика, которую не страшно взять в дорогу. Современный голос.</p>
+              <div class="card-tags"><span>travel</span><span>pop</span><span>fingerstyle</span></div>
+            </div>
+          </article>
+
+          <article class="guitar-card" data-type="acoustic" data-reveal>
+            <button class="card-media" type="button" data-open="takamine" aria-label="Подробнее о гитаре Takamine">
+              <img src="assets/takamine.jpg" alt="Акустическая гитара Takamine с цветочной инкрустацией на грифе" loading="lazy" style="--focus: 50% 63%;">
+              <span class="card-badge">Акустика</span>
+              <span class="card-number">04</span>
+              <span class="card-open">Подробнее <span aria-hidden="true">↗</span></span>
+            </button>
+            <div class="card-body">
+              <div class="card-meta"><span>OM / 000</span><span>Natural</span></div>
+              <h3>Takamine</h3>
+              <p>Тёплая, собранная акустика с красивой цветочной инкрустацией и честным деревянным тембром.</p>
+              <div class="card-tags"><span>folk</span><span>fingerstyle</span><span>country</span></div>
+            </div>
+          </article>
+
+          <article class="guitar-card" data-type="acoustic" data-reveal>
+            <button class="card-media" type="button" data-open="crafter" aria-label="Подробнее о гитаре Crafter">
+              <img src="assets/crafter.jpg" alt="Акустическая гитара Crafter с вырезом и звукоснимателем" loading="lazy" style="--focus: 50% 58%;">
+              <span class="card-badge">Акустика</span>
+              <span class="card-number">05</span>
+              <span class="card-open">Подробнее <span aria-hidden="true">↗</span></span>
+            </button>
+            <div class="card-body">
+              <div class="card-meta"><span>Grand auditorium</span><span>Cutaway</span></div>
+              <h3>Crafter</h3>
+              <p>Богатая отделка, удобный вырез и звукосниматель для тех вечеров, когда нужен звук в линию.</p>
+              <div class="card-tags"><span>acoustic rock</span><span>folk</span><span>blues</span></div>
+            </div>
+          </article>
+
+          <article class="guitar-card" data-type="electric" data-reveal>
+            <button class="card-media" type="button" data-open="jazzmaster" aria-label="Подробнее о гитаре Fender Jazzmaster">
+              <img src="assets/jazzmaster.jpg" alt="Голубая электрогитара Fender Jazzmaster с золотым пикгардом" loading="lazy" style="--focus: 58% 42%;">
+              <span class="card-badge">Электро</span>
+              <span class="card-number">06</span>
+              <span class="card-open">Подробнее <span aria-hidden="true">↗</span></span>
+            </button>
+            <div class="card-body">
+              <div class="card-meta"><span>Offset</span><span>25.5"</span></div>
+              <h3>Fender Jazzmaster</h3>
+              <p>Голубая мечта с золотым пикгардом. Мягкие single-coil, плавающее тремоло и характерный «колокольчик».</p>
+              <div class="card-tags"><span>surf</span><span>indie</span><span>shoegaze</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section styles" id="styles">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">02 / Гид по звуку</p>
+          <div class="section-head-grid">
+            <h2>Что взять,<br><em>если хочется...</em></h2>
+            <p class="section-intro">Быстрый гид по настроению. Нажмите на строку — откроется гитара, которая чаще всего отвечает за это настроение в моей коллекции.</p>
+          </div>
+        </div>
+
+        <div class="style-list" data-reveal>
+          <button class="style-row" type="button" data-open="sg">
+            <span class="style-index">01</span>
+            <span class="style-main">
+              <span class="style-name">Рок, блюз-рок, панк</span>
+              <span class="style-desc">Плотные аккорды, рычаг и немного агрессии</span>
+            </span>
+            <span class="style-pick">Gibson SG <span aria-hidden="true">↗</span></span>
+          </button>
+
+          <button class="style-row" type="button" data-open="jazzmaster">
+            <span class="style-index">02</span>
+            <span class="style-main">
+              <span class="style-name">Инди, сёрф, шугейз</span>
+              <span class="style-desc">Пространство, тремоло и немного мечтательности</span>
+            </span>
+            <span class="style-pick">Fender Jazzmaster <span aria-hidden="true">↗</span></span>
+          </button>
+
+          <button class="style-row" type="button" data-open="takamine">
+            <span class="style-index">03</span>
+            <span class="style-main">
+              <span class="style-name">Фингерстайл, фолк, кантри</span>
+              <span class="style-desc">Тихая песня, перебор и тёплый деревянный тембр</span>
+            </span>
+            <span class="style-pick">Takamine <span aria-hidden="true">↗</span></span>
+          </button>
+
+          <button class="style-row" type="button" data-open="luna">
+            <span class="style-index">04</span>
+            <span class="style-main">
+              <span class="style-name">Блюз, джаз, рокабилли</span>
+              <span class="style-desc">Чистый звук, полуакустический воздух и лунный вайб</span>
+            </span>
+            <span class="style-pick">Luna <span aria-hidden="true">↗</span></span>
+          </button>
+
+          <button class="style-row" type="button" data-open="enya">
+            <span class="style-index">05</span>
+            <span class="style-main">
+              <span class="style-name">Дорога, практика, поп</span>
+              <span class="style-desc">Лёгкая гитара, которая не боится чемодана и перемен</span>
+            </span>
+            <span class="style-pick">Enya Nova Go <span aria-hidden="true">↗</span></span>
+          </button>
+
+          <button class="style-row" type="button" data-open="crafter">
+            <span class="style-index">06</span>
+            <span class="style-main">
+              <span class="style-name">Тёплый акустический грув</span>
+              <span class="style-desc">Живой звук в линию, вырез и богатая отделка</span>
+            </span>
+            <span class="style-pick">Crafter <span aria-hidden="true">↗</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <img src="assets/group-5.jpg" alt="Акустические гитары Crafter и Takamine, а также укулеле" loading="lazy">
+          <span class="about-stamp" aria-hidden="true">andrey<br>at home</span>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow">03 / Обо мне</p>
+          <h2>Привет, я <em>Андрей.</em></h2>
+          <p>Гитары появились в моей жизни как способ отключиться от шума, а остались как способ этот шум собрать в музыку. Я не гоняюсь за редкими моделями — я ищу инструменты, с которыми хочется играть каждый день.</p>
+          <blockquote>«Хорошая гитара — это не та, что висит на стене, а та, что всегда под рукой.»</blockquote>
+          <p>Здесь собраны шесть из них. За кадром остались большая акустика, укулеле и несколько коробок со струнами — но это уже совсем другая история.</p>
+
+          <div class="about-facts">
+            <div><span>Любимый звук</span><strong>тёплый, с грязью</strong></div>
+            <div><span>Строй</span><strong>standard / drop D</strong></div>
+            <div><span>Медиатор</span><strong>1.0 mm</strong></div>
+          </div>
+
+          <a class="text-link" href="#contact">Поговорить о гитарах <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">04 / Фото</p>
+          <div class="section-head-grid">
+            <h2>Домашняя<br><em>сессия.</em></h2>
+            <p class="section-intro">Без студийного света — просто гитары, стол и немного проводов. Нажмите на фотографию, чтобы рассмотреть поближе.</p>
+          </div>
+        </div>
+
+        <div class="gallery-grid" data-reveal>
+          <button class="gallery-item" type="button" data-lightbox="assets/luna.jpg" data-caption="Luna Semi-Hollow · белая полуакустика">
+            <img src="assets/luna.jpg" alt="Luna Semi-Hollow крупным планом" loading="lazy">
+            <span class="gallery-caption"><span>01</span> Luna</span>
+          </button>
+          <button class="gallery-item" type="button" data-lightbox="assets/sg.jpg" data-caption="Gibson SG · красная электрика">
+            <img src="assets/sg.jpg" alt="Gibson SG крупным планом" loading="lazy">
+            <span class="gallery-caption"><span>02</span> Gibson SG</span>
+          </button>
+          <button class="gallery-item" type="button" data-lightbox="assets/enya.jpg" data-caption="Enya Nova Go · карбоновая акустика">
+            <img src="assets/enya.jpg" alt="Enya Nova Go крупным планом" loading="lazy">
+            <span class="gallery-caption"><span>03</span> Enya Nova Go</span>
+          </button>
+          <button class="gallery-item gallery-item-wide" type="button" data-lightbox="assets/group-4.jpg" data-caption="Takamine и Fender Jazzmaster · домашняя сессия">
+            <img src="assets/group-4.jpg" alt="Takamine, Fender Jazzmaster и большая акустика" loading="lazy">
+            <span class="gallery-caption"><span>04</span> Акустика и электрика</span>
+          </button>
+          <button class="gallery-item" type="button" data-lightbox="assets/group-5.jpg" data-caption="Crafter, Takamine и укулеле · акустическая компания">
+            <img src="assets/group-5.jpg" alt="Crafter, Takamine и укулеле" loading="lazy">
+            <span class="gallery-caption"><span>05</span> Акустическая компания</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="eyebrow">05 / Контакт</p>
+          <h2>Есть гитара,<br><em>о которой стоит поговорить?</em></h2>
+        </div>
+        <div class="footer-contact">
+          <p>Пишите, если хотите обсудить гитары, звук, струны или просто показать свой инструмент.</p>
+          <a class="footer-email" href="mailto:hello@andreyguitars.ru">hello@andreyguitars.ru</a>
+          <a class="footer-telegram" href="https://t.me/andreyguitars" target="_blank" rel="noreferrer">Telegram · @andreyguitars <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Andrey Guitars</span>
+        <span>Сделано вручную · Москва</span>
+        <a href="#top">Наверх <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="guitar-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" type="button" data-close aria-label="Закрыть">×</button>
+      <div class="modal-media">
+        <img id="modal-image" alt="">
+        <span class="modal-badge" id="modal-badge"></span>
+      </div>
+      <div class="modal-content">
+        <p class="eyebrow" id="modal-type"></p>
+        <h2 id="modal-title"></h2>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-specs" id="modal-specs"></div>
+        <div class="modal-styles">
+          <h4>Для каких стилей</h4>
+          <div class="card-tags" id="modal-tags"></div>
+        </div>
+        <p class="modal-note" id="modal-note"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр фотографии">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <button class="lightbox-close" type="button" data-lightbox-close aria-label="Закрыть">×</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-image" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
